@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smart Community Hub | Admin Announcements</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="brand" href="index.html">
+        Smart Community Hub <span id="navIdentity" class="nav-identity" aria-hidden="true"></span>
+      </a>
+
+      <nav class="links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="announcements.html">Announcements</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="profile.html">Profile</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1>Admin Announcements</h1>
+      <p class="muted">Create, update, or delete announcements.</p>
+
+      <section class="card">
+        <h2>Create Announcement</h2>
+        <form id="annForm" novalidate>
+          <div class="field">
+            <label for="aTitle">Title *</label>
+            <input id="aTitle" required minlength="3" />
+            <small class="error" id="err-aTitle"></small>
+          </div>
+
+          <div class="field">
+            <label for="aBody">Body *</label>
+            <textarea id="aBody" rows="4" required minlength="5"></textarea>
+            <small class="error" id="err-aBody"></small>
+          </div>
+
+          <button class="btn" type="submit">Publish</button>
+          <p class="status" id="aStatus" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <div class="spacer"></div>
+
+      <section class="card">
+        <h2>Manage Announcements</h2>
+        <p class="status" id="listStatus" aria-live="polite"></p>
+
+        <div class="table-wrap" role="region" aria-label="Announcements table" tabindex="0">
+          <table class="table" id="annTable">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Created</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="editSection" hidden style="margin-top:16px;">
+        <h2>Edit Announcement</h2>
+        <form id="editForm" novalidate>
+          <input type="hidden" id="editId" />
+
+          <div class="field">
+            <label for="editTitle">Title *</label>
+            <input id="editTitle" required minlength="3" />
+            <small class="error" id="err-editTitle"></small>
+          </div>
+
+          <div class="field">
+            <label for="editBody">Body *</label>
+            <textarea id="editBody" rows="4" required minlength="5"></textarea>
+            <small class="error" id="err-editBody"></small>
+          </div>
+
+          <div class="cta">
+            <button class="btn" type="submit">Save</button>
+            <button class="btn ghost" type="button" id="cancelEdit">Cancel</button>
+          </div>
+
+          <p class="status" id="editStatus" aria-live="polite"></p>
+        </form>
+      </section>
+
+    </section>
+
+    <footer class="footer">
+      <small>© <span id="year"></span> Smart Community Hub</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+  <!-- ✅ IMPORTANT: load the admin dashboard JS -->
+  <script src="admin-announcements.js"></script>
+</body>
+</html>

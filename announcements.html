@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smart Community Hub | Announcements</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="home.html">Smart Community Hub</a>
+
+      <!-- Admin / Welcome User -->
+      <span id="navIdentity" class="nav-badge"></span>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="announcements.html" class="active">Announcements</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="profile.html">Profile</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= PAGE ================= -->
+  <main class="page">
+    <section class="container">
+
+      <!-- Header -->
+      <div class="page-head">
+        <div>
+          <h1 class="page-title">Announcements</h1>
+          <p class="page-subtitle">Latest community news and updates.</p>
+        </div>
+
+        <!-- Admin-only button (JS controls visibility) -->
+        <button id="newAnnouncementBtn" class="btn-primary">
+          <span class="btn-icon">＋</span>
+          New Announcement
+        </button>
+      </div>
+
+      <!-- Status / empty message -->
+      <div id="announcementsStatus" class="status"></div>
+
+      <!-- Announcement cards (JS renders here) -->
+      <div id="announcementsList" class="cards-grid"></div>
+
+      <!-- Footer -->
+      <footer class="page-footer">
+        © 2026 Smart Community Hub
+      </footer>
+
+    </section>
+  </main>
+
+  <!-- ================= SCRIPTS ================= -->
+  <!-- script.js handles navbar identity -->
+  <script src="script.js"></script>
+
+  <!-- announcements.js handles fetching & rendering -->
+  <script src="announcements.js"></script>
+</body>
+</html>

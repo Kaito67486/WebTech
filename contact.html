@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smart Community Hub | Contact Us</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="brand" href="index.html">Smart Community Hub 
+      <span id="navIdentity" class="nav-identity" aria-hidden="true"></span></a>
+      <nav class="links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="announcements.html">Announcements</a>
+        <a class="active" href="contact.html">Contact Us</a>
+        <a href="/profile">Profile</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1>Contact Us</h1>
+      <p class="muted">Submit enquiries or registrations online. Fields marked * are required.</p>
+
+      <section class="card">
+        <form id="contactForm" novalidate>
+          <div class="grid-2">
+            <div class="field">
+              <label for="fullName">Full Name *</label>
+              <input id="fullName" name="fullName" required minlength="3" autocomplete="name" />
+              <small class="error" id="err-fullName"></small>
+            </div>
+
+            <div class="field">
+              <label for="email">Email *</label>
+              <input id="email" name="email" type="email" required autocomplete="email" />
+              <small class="error" id="err-email"></small>
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone (optional)</label>
+              <input id="phone" name="phone" inputmode="tel" autocomplete="tel" />
+              <small class="error" id="err-phone"></small>
+            </div>
+
+            <div class="field">
+              <label for="serviceType">Service Type *</label>
+              <select id="serviceType" name="serviceType" required>
+                <option value="">-- Select --</option>
+                <option value="Enquiry">Enquiry</option>
+                <option value="Registration">Registration</option>
+                <option value="Volunteer">Volunteer</option>
+              </select>
+              <small class="error" id="err-serviceType"></small>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+            <small class="error" id="err-message"></small>
+          </div>
+
+          <button class="btn" type="submit">Submit</button>
+          <p id="contactMessageStatus" class="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </section>
+
+    <footer class="footer">
+      <small>© <span id="year"></span> Smart Community Hub</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

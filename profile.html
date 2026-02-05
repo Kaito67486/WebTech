@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smart Community Hub | Profile</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="brand" href="index.html">
+        Smart Community Hub
+        <span id="navIdentity" class="nav-identity"></span>
+      </a>
+
+      <nav class="links">
+        <a href="index.html">Home</a>
+        <a href="announcements.html">Announcements</a>
+        <a href="contact.html">Contact Us</a>
+        <a class="active" href="profile.html">Profile</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1>Profile</h1>
+      <p class="muted">Account information</p>
+
+      <div class="card" style="max-width:420px;">
+        <p><strong>Email:</strong> <span id="profileEmail">—</span></p>
+        <p><strong>Role:</strong> <span id="profileRole">—</span></p>
+
+        <div class="spacer"></div>
+
+        <button class="btn danger" id="logoutBtn">Logout</button>
+        <p class="status" id="profileStatus"></p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>© <span id="year"></span> Smart Community Hub</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+  <script src="profile.js"></script>
+</body>
+</html>
